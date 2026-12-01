@@ -13,10 +13,15 @@
     "NODE_ENV": "production",
     "PORT": "3000",
   },
+  // Workers Logs and Traces off so nothing counts toward Observability billing; `wrangler tail` still streams live logs.
   "observability": {
+    "enabled": false,
     "logs": {
-      "enabled": true,
-      "invocation_logs": true,
+      "enabled": false,
+      "invocation_logs": false,
+    },
+    "traces": {
+      "enabled": false,
     },
   },
 }
