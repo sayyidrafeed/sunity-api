@@ -11,7 +11,7 @@ the same conventions as a ticket-by-ticket tutorial.
 
 | Layer             | Technology                                                                                   |
 | ----------------- | -------------------------------------------------------------------------------------------- |
-| Runtime           | Bun 1.1+ for local dev (`src/server.ts`), Cloudflare Workers in production (`src/worker.ts`) |
+| Runtime           | Bun 1.4+ for local dev (`src/server.ts`), Cloudflare Workers in production (`src/worker.ts`) |
 | Language          | TypeScript 6+ in ESM mode (`module: NodeNext`)                                               |
 | Web framework     | Express 5                                                                                    |
 | Database ORM      | Drizzle ORM + PostgreSQL (via `postgres` / postgres.js)                                      |

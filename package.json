@@ -33,38 +33,39 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@asteasolutions/zod-to-openapi": "^8.5.0",
-    "@aws-sdk/client-s3": "^3.1048.0",
-    "@aws-sdk/s3-request-presigner": "^3.1045.0",
-    "@opentelemetry/api": "^1.9.1",
-    "@scalar/express-api-reference": "^0.9.8",
-    "better-auth": "^1.4.6",
+    "@asteasolutions/zod-to-openapi": "^9.3.0",
+    "@aws-sdk/client-s3": "^3.1191.0",
+    "@aws-sdk/s3-request-presigner": "^3.1191.0",
+    "@opentelemetry/api": "^1.10.0",
+    "@scalar/express-api-reference": "^0.10.49",
+    "better-auth": "^1.7.30",
     "cors": "^2.8.6",
-    "dotenv": "^17.3.1",
-    "drizzle-orm": "^0.45.2",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
     "drizzle-zod": "^0.8.3",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "midtrans-client": "^1.4.3",
-    "postgres": "^3.4.7",
-    "zod": "^4.3.6"
+    "postgres": "^4.3.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20250409.0",
+    "@cloudflare/workers-types": "^5.20261214.1",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/midtrans-client": "^1.4.0",
-    "@types/node": "^25.5.0",
-    "@typescript/native-preview": "^7.0.0-dev.20260207.1",
-    "drizzle-kit": "^0.31.10",
+    "@types/node": "^26.6.12",
+    "@typescript/native-preview": "^7.0.0-dev.20260707.2",
+    "drizzle-kit": "^0.31.11",
     "husky": "^9.1.7",
-    "oxfmt": "^0.43.0",
-    "oxlint": "^1.58.0",
-    "tsx": "^4.21.0",
-    "typescript": "^6.0.2",
-    "wrangler": "^4.28.0"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.173.1"
   },
   "engines": {
-    "bun": ">=1.1.0",
+    "bun": ">=1.4.5",
     "node": ">=20"
-  }
+  },
+  "packageManager": "bun@1.4.5"
 }
